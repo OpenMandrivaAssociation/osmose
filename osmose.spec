@@ -3,7 +3,7 @@
 
 Name:		osmose
 Version:	0.9.96
-Release:	3
+Release:	4
 
 Summary:	A Sega Master System emulator
 License:	GPLv3
@@ -22,7 +22,7 @@ Osmose is a Sega Master System Emulator. Now it has Qt4 GUI.
 
 %prep
 %setup -q -n %{oname}-%{oversion}
-%patch0 -p1
+%patch 0 -p1
 
 %build
 %qmake_qt4 %{oname}-%{oversion}.pro
